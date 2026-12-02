@@ -172,6 +172,7 @@
 2026-12-02T15:35:47.539+07:00  WARN 28956 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
 2026-12-02T15:35:47.540+07:00  INFO 28956 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
 2026-12-02T15:35:47.542+07:00  INFO 28956 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+<<<<<<< HEAD
 2026-12-02T15:37:33.692+07:00  INFO 17204 --- [restartedMain] tacos.TacoCloudApplication               : Starting TacoCloudApplication using Java 25.0.5 with PID 17204 (D:\work\isd-in-action\taco-cloud\target\classes started by User in D:\work\isd-in-action\taco-cloud)
 2026-12-02T15:37:33.694+07:00  INFO 17204 --- [restartedMain] tacos.TacoCloudApplication               : No active profile set, falling back to 1 default profile: "default"
 2026-12-02T15:37:33.750+07:00  INFO 17204 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
@@ -189,6 +190,25 @@
 2026-12-02T15:37:35.772+07:00  INFO 17204 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
 2026-12-02T15:37:36.228+07:00  INFO 17204 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T15:37:36.314+07:00  INFO 17204 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+=======
+2026-12-02T16:09:08.911+07:00  INFO 18520 --- [restartedMain] tacos.TacoCloudApplication               : Starting TacoCloudApplication using Java 25.0.5.1 with PID 18520 (D:\Week_3.1_isd\isd-in-action\taco-cloud\target\classes started by paken in D:\Week_3.1_isd\isd-in-action\taco-cloud)
+2026-12-02T16:09:08.914+07:00  INFO 18520 --- [restartedMain] tacos.TacoCloudApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T16:09:08.968+07:00  INFO 18520 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T16:09:08.968+07:00  INFO 18520 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T16:09:09.825+07:00  INFO 18520 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T16:09:09.882+07:00  INFO 18520 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 3 JPA repository interfaces.
+2026-12-02T16:09:10.661+07:00  INFO 18520 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-02T16:09:10.682+07:00  INFO 18520 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T16:09:10.683+07:00  INFO 18520 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T16:09:10.746+07:00  INFO 18520 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1777 ms
+2026-12-02T16:09:11.078+07:00  INFO 18520 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-02T16:09:11.268+07:00  INFO 18520 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn0: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-02T16:09:11.270+07:00  INFO 18520 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-02T16:09:11.306+07:00  INFO 18520 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T16:09:11.359+07:00  INFO 18520 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-02T16:09:11.760+07:00  INFO 18520 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T16:09:11.840+07:00  INFO 18520 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 	Database JDBC URL [jdbc:h2:mem:tacocloud]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -200,6 +220,7 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
+<<<<<<< HEAD
 <<<<<<< HEAD
 2026-12-02T15:37:37.145+07:00  INFO 17204 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T15:37:37.193+07:00  INFO 17204 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
@@ -239,6 +260,8 @@
 2026-12-02T15:49:04.161+07:00  INFO 29676 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T15:49:04.222+07:00  INFO 29676 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 =======
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 2026-12-02T16:09:12.883+07:00  INFO 18520 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T16:09:12.943+07:00  INFO 18520 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T16:09:13.049+07:00  INFO 18520 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
@@ -268,7 +291,10 @@
 2026-12-02T16:31:31.465+07:00  INFO 19008 --- [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
 2026-12-02T16:31:32.095+07:00  INFO 19008 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T16:31:32.189+07:00  INFO 19008 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+<<<<<<< HEAD
 >>>>>>> 87ff2c2 (ส่งละค้าบ4.1)
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 	Database JDBC URL [jdbc:h2:mem:tacocloud]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -280,6 +306,7 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
+<<<<<<< HEAD
 <<<<<<< HEAD
 2026-12-02T15:49:05.145+07:00  INFO 29676 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T15:49:05.190+07:00  INFO 29676 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
@@ -308,6 +335,8 @@
 2026-12-02T18:42:23.090+07:00  INFO 2080 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T18:42:23.180+07:00  INFO 2080 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 =======
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 2026-12-02T16:31:33.432+07:00  INFO 19008 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T16:31:33.496+07:00  INFO 19008 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T16:31:33.593+07:00  INFO 19008 --- [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
@@ -358,7 +387,10 @@
 2026-12-02T16:31:38.573+07:00  INFO 19008 --- [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
 2026-12-02T16:31:38.607+07:00  INFO 19008 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T16:31:38.610+07:00  INFO 19008 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+<<<<<<< HEAD
 >>>>>>> 87ff2c2 (ส่งละค้าบ4.1)
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 	Database JDBC URL [jdbc:h2:mem:tacocloud]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -370,6 +402,7 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
+<<<<<<< HEAD
 <<<<<<< HEAD
 2026-12-02T18:42:24.307+07:00  INFO 2080 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T18:42:24.363+07:00  INFO 2080 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
@@ -422,6 +455,8 @@
 2026-12-02T18:42:29.503+07:00  INFO 2080 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T18:42:29.510+07:00  INFO 2080 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 =======
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 2026-12-02T16:31:38.760+07:00  INFO 19008 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T16:31:38.799+07:00  INFO 19008 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T16:31:38.884+07:00  WARN 19008 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
@@ -476,7 +511,10 @@
 2026-12-02T16:31:43.926+07:00  INFO 19008 --- [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
 2026-12-02T16:31:43.953+07:00  INFO 19008 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T16:31:43.955+07:00  INFO 19008 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+<<<<<<< HEAD
 >>>>>>> 87ff2c2 (ส่งละค้าบ4.1)
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 	Database JDBC URL [jdbc:h2:mem:tacocloud]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -488,6 +526,7 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
+<<<<<<< HEAD
 <<<<<<< HEAD
 2026-12-02T18:42:29.635+07:00  INFO 2080 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T18:42:29.674+07:00  INFO 2080 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
@@ -544,6 +583,8 @@
 2026-12-02T18:42:35.892+07:00  INFO 2080 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T18:42:35.897+07:00  INFO 2080 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 =======
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 2026-12-02T16:31:44.062+07:00  INFO 19008 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T16:31:44.083+07:00  INFO 19008 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T16:31:44.156+07:00  WARN 19008 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
@@ -598,7 +639,10 @@
 2026-12-02T16:34:39.840+07:00  INFO 19176 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
 2026-12-02T16:34:40.239+07:00  INFO 19176 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
 2026-12-02T16:34:40.325+07:00  INFO 19176 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+<<<<<<< HEAD
 >>>>>>> 87ff2c2 (ส่งละค้าบ4.1)
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 	Database JDBC URL [jdbc:h2:mem:tacocloud]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -610,6 +654,7 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
+<<<<<<< HEAD
 <<<<<<< HEAD
 2026-12-02T18:42:36.072+07:00  INFO 2080 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T18:42:36.109+07:00  INFO 2080 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
@@ -649,6 +694,8 @@
 2026-12-02T18:42:37.713+07:00  INFO 2080 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
 2026-12-02T18:42:37.715+07:00  INFO 2080 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
 =======
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
 2026-12-02T16:34:41.494+07:00  INFO 19176 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 2026-12-02T16:34:41.570+07:00  INFO 19176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T16:34:41.653+07:00  INFO 19176 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
@@ -849,4 +896,7 @@
 2026-12-02T16:36:11.034+07:00  INFO 9652 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T16:36:11.036+07:00  INFO 9652 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
 2026-12-02T16:36:11.038+07:00  INFO 9652 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+<<<<<<< HEAD
 >>>>>>> 87ff2c2 (ส่งละค้าบ4.1)
+=======
+>>>>>>> 87ff2c275ac47f7e58ecd51c891a1b65d8e773e9
