@@ -1,4 +1,19 @@
 spring:
   datasource:
+    url: jdbc:h2:mem:tacocloud;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
     generate-unique-name: false
     name: tacocloud
+
+server:
+  port: 8081
+
+logging:
+  level:
+    root: INFO
+    tacos: INFO
+    "[org.springframework.security]": INFO
+    "[org.springframework.web]": INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/taco-cloud.log
