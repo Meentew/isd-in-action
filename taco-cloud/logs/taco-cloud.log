@@ -1,0 +1,174 @@
+2026-12-02T15:30:06.822+07:00  INFO 7580 --- [restartedMain] tacos.TacoCloudApplication               : Starting TacoCloudApplication using Java 25.0.5 with PID 7580 (D:\work\isd-in-action\taco-cloud\target\classes started by User in D:\work\isd-in-action\taco-cloud)
+2026-12-02T15:30:06.825+07:00  INFO 7580 --- [restartedMain] tacos.TacoCloudApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T15:30:06.874+07:00  INFO 7580 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T15:30:06.875+07:00  INFO 7580 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T15:30:07.595+07:00  INFO 7580 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T15:30:07.641+07:00  INFO 7580 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 3 JPA repository interfaces.
+2026-12-02T15:30:08.341+07:00  INFO 7580 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-02T15:30:08.352+07:00  INFO 7580 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T15:30:08.353+07:00  INFO 7580 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T15:30:08.401+07:00  INFO 7580 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1526 ms
+2026-12-02T15:30:08.605+07:00  INFO 7580 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-02T15:30:08.751+07:00  INFO 7580 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn0: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-02T15:30:08.753+07:00  INFO 7580 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-02T15:30:08.784+07:00  INFO 7580 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T15:30:08.824+07:00  INFO 7580 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-02T15:30:09.147+07:00  INFO 7580 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T15:30:09.220+07:00  INFO 7580 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T15:30:10.065+07:00  INFO 7580 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T15:30:10.115+07:00  INFO 7580 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:30:10.182+07:00  INFO 7580 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T15:30:10.403+07:00  WARN 7580 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T15:30:10.468+07:00  INFO 7580 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-02T15:30:10.843+07:00  INFO 7580 --- [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:tacocloud'
+2026-12-02T15:30:11.010+07:00  INFO 7580 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T15:30:11.072+07:00  INFO 7580 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-02T15:30:11.078+07:00  INFO 7580 --- [restartedMain] tacos.TacoCloudApplication               : Started TacoCloudApplication in 4.675 seconds (process running for 5.075)
+2026-12-02T15:30:20.724+07:00  INFO 7580 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-02T15:30:20.732+07:00  INFO 7580 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-02T15:30:20.738+07:00  INFO 7580 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:30:20.745+07:00  WARN 7580 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-02T15:30:20.746+07:00  INFO 7580 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-02T15:30:20.747+07:00  INFO 7580 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+2026-12-02T15:30:35.382+07:00  INFO 19624 --- [restartedMain] tacos.TacoCloudApplication               : Starting TacoCloudApplication using Java 25.0.5 with PID 19624 (D:\work\isd-in-action\taco-cloud\target\classes started by User in D:\work\isd-in-action\taco-cloud)
+2026-12-02T15:30:35.389+07:00 DEBUG 19624 --- [restartedMain] tacos.TacoCloudApplication               : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-02T15:30:35.398+07:00  INFO 19624 --- [restartedMain] tacos.TacoCloudApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T15:30:35.495+07:00  INFO 19624 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T15:30:35.496+07:00  INFO 19624 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T15:30:36.258+07:00  INFO 19624 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T15:30:36.302+07:00  INFO 19624 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 3 JPA repository interfaces.
+2026-12-02T15:30:36.907+07:00  INFO 19624 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-02T15:30:36.917+07:00  INFO 19624 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T15:30:36.918+07:00  INFO 19624 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T15:30:36.986+07:00  INFO 19624 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1489 ms
+2026-12-02T15:30:37.186+07:00  INFO 19624 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-02T15:30:37.325+07:00  INFO 19624 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn0: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-02T15:30:37.327+07:00  INFO 19624 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-02T15:30:37.354+07:00  INFO 19624 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T15:30:37.396+07:00  INFO 19624 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-02T15:30:37.720+07:00  INFO 19624 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T15:30:37.807+07:00  INFO 19624 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T15:30:38.760+07:00  INFO 19624 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T15:30:38.832+07:00  INFO 19624 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:30:38.930+07:00  INFO 19624 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T15:30:39.139+07:00  WARN 19624 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T15:30:39.208+07:00  INFO 19624 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-02T15:30:39.621+07:00  INFO 19624 --- [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:tacocloud'
+2026-12-02T15:30:39.689+07:00  INFO 19624 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T15:30:39.757+07:00  INFO 19624 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-02T15:30:39.764+07:00  INFO 19624 --- [restartedMain] tacos.TacoCloudApplication               : Started TacoCloudApplication in 4.824 seconds (process running for 5.229)
+2026-12-02T15:30:45.118+07:00  INFO 19624 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-02T15:30:45.128+07:00  INFO 19624 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-02T15:30:45.142+07:00  INFO 19624 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:30:45.149+07:00  WARN 19624 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-02T15:30:45.150+07:00  INFO 19624 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-02T15:30:45.152+07:00  INFO 19624 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+2026-12-02T15:31:02.401+07:00  INFO 16720 --- [restartedMain] tacos.TacoCloudApplication               : Starting TacoCloudApplication using Java 25.0.5 with PID 16720 (D:\work\isd-in-action\taco-cloud\target\classes started by User in D:\work\isd-in-action\taco-cloud)
+2026-12-02T15:31:02.404+07:00 DEBUG 16720 --- [restartedMain] tacos.TacoCloudApplication               : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-02T15:31:02.405+07:00  INFO 16720 --- [restartedMain] tacos.TacoCloudApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T15:31:02.455+07:00  INFO 16720 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T15:31:02.455+07:00  INFO 16720 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T15:31:03.203+07:00  INFO 16720 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T15:31:03.252+07:00  INFO 16720 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 3 JPA repository interfaces.
+2026-12-02T15:31:03.817+07:00  INFO 16720 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-12-02T15:31:03.829+07:00  INFO 16720 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T15:31:03.830+07:00  INFO 16720 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T15:31:03.880+07:00  INFO 16720 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1424 ms
+2026-12-02T15:31:04.070+07:00  INFO 16720 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-02T15:31:04.211+07:00  INFO 16720 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn0: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-02T15:31:04.213+07:00  INFO 16720 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-02T15:31:04.240+07:00  INFO 16720 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T15:31:04.279+07:00  INFO 16720 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-02T15:31:04.582+07:00  INFO 16720 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T15:31:04.643+07:00  INFO 16720 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T15:31:05.482+07:00  INFO 16720 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T15:31:05.529+07:00  INFO 16720 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:31:05.594+07:00  INFO 16720 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T15:31:05.781+07:00  WARN 16720 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T15:31:05.849+07:00  INFO 16720 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-02T15:31:06.248+07:00  INFO 16720 --- [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:tacocloud'
+2026-12-02T15:31:06.311+07:00  INFO 16720 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T15:31:06.382+07:00  INFO 16720 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-12-02T15:31:06.388+07:00  INFO 16720 --- [restartedMain] tacos.TacoCloudApplication               : Started TacoCloudApplication in 4.411 seconds (process running for 4.881)
+2026-12-02T15:31:15.117+07:00  INFO 16720 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-02T15:31:15.126+07:00  INFO 16720 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-02T15:31:15.131+07:00  INFO 16720 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:31:15.140+07:00  WARN 16720 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-02T15:31:15.141+07:00  INFO 16720 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-02T15:31:15.143+07:00  INFO 16720 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+2026-12-02T15:34:43.222+07:00  INFO 28956 --- [restartedMain] tacos.TacoCloudApplication               : Starting TacoCloudApplication using Java 25.0.5 with PID 28956 (D:\work\isd-in-action\taco-cloud\target\classes started by User in D:\work\isd-in-action\taco-cloud)
+2026-12-02T15:34:43.225+07:00  INFO 28956 --- [restartedMain] tacos.TacoCloudApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T15:34:43.283+07:00  INFO 28956 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T15:34:43.283+07:00  INFO 28956 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T15:34:44.194+07:00  INFO 28956 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T15:34:44.243+07:00  INFO 28956 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 40 ms. Found 3 JPA repository interfaces.
+2026-12-02T15:34:45.048+07:00  INFO 28956 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-02T15:34:45.060+07:00  INFO 28956 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T15:34:45.060+07:00  INFO 28956 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T15:34:45.107+07:00  INFO 28956 --- [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1824 ms
+2026-12-02T15:34:45.309+07:00  INFO 28956 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-02T15:34:45.451+07:00  INFO 28956 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn0: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-02T15:34:45.452+07:00  INFO 28956 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-02T15:34:45.482+07:00  INFO 28956 --- [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T15:34:45.529+07:00  INFO 28956 --- [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-02T15:34:45.848+07:00  INFO 28956 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T15:34:45.909+07:00  INFO 28956 --- [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T15:34:46.848+07:00  INFO 28956 --- [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T15:34:46.912+07:00  INFO 28956 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:34:46.988+07:00  INFO 28956 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T15:34:47.199+07:00  WARN 28956 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T15:34:47.267+07:00  INFO 28956 --- [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-02T15:34:47.678+07:00  INFO 28956 --- [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:tacocloud'
+2026-12-02T15:34:47.750+07:00  INFO 28956 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T15:34:47.829+07:00  INFO 28956 --- [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-02T15:34:47.840+07:00  INFO 28956 --- [restartedMain] tacos.TacoCloudApplication               : Started TacoCloudApplication in 5.047 seconds (process running for 5.581)
+2026-12-02T15:35:47.495+07:00  INFO 28956 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-02T15:35:47.518+07:00  INFO 28956 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-02T15:35:47.526+07:00  INFO 28956 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:35:47.539+07:00  WARN 28956 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-02T15:35:47.540+07:00  INFO 28956 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-02T15:35:47.542+07:00  INFO 28956 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
