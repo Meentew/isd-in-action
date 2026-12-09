@@ -4,7 +4,6 @@ import jakarta.validation.Valid;
 
 import lombok.extern.slf4j.Slf4j;
 
-import org.jspecify.annotations.NonNull;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.stereotype.Controller;
 import org.springframework.validation.Errors;
@@ -35,7 +34,6 @@ public class OrderController {
   public String orderForm(
       @AuthenticationPrincipal User user,
       @ModelAttribute TacoOrder order) {
-
     if (order.getDeliveryName() == null) {
       order.setDeliveryName(user.getFullname());
     }
@@ -56,7 +54,7 @@ public class OrderController {
 
   @PostMapping
   public String processOrder(
-      @Valid @NonNull TacoOrder order, Errors errors,
+      @Valid TacoOrder order, Errors errors,
       SessionStatus sessionStatus,
       @AuthenticationPrincipal User user) {
 

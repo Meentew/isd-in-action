@@ -1,5 +1,6 @@
 package tacos.web;
 
+import java.security.Principal;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -20,10 +21,8 @@ import tacos.Ingredient;
 import tacos.Ingredient.Type;
 import tacos.TacoOrder;
 import tacos.Taco;
-import tacos.data.IngredientRepository;
-
-import java.security.Principal;
 import tacos.User;
+import tacos.data.IngredientRepository;
 import tacos.data.UserRepository;
 
 @Slf4j
@@ -36,16 +35,10 @@ public class DesignTacoController {
   private final UserRepository userRepo;
 
   public DesignTacoController(
-        IngredientRepository ingredientRepo,
-        UserRepository userRepo) {
+      IngredientRepository ingredientRepo,
+      UserRepository userRepo) {
     this.ingredientRepo = ingredientRepo;
     this.userRepo = userRepo;
-  }
-
-  @ModelAttribute(name = "user")
-  public User user(Principal principal) {
-    String username = principal.getName();
-    return userRepo.findByUsername(username);
   }
 
   @ModelAttribute
@@ -68,6 +61,12 @@ public class DesignTacoController {
   @ModelAttribute(name = "taco")
   public Taco taco() {
     return new Taco();
+  }
+
+  @ModelAttribute(name = "user")
+  public User user(Principal principal) {
+    String username = principal.getName();
+    return userRepo.findByUsername(username);
   }
 
   @GetMapping

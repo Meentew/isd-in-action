@@ -32,7 +32,7 @@ public class TacoOrder implements Serializable {
   private Long id;
 
   private Date placedAt = new Date();
-
+  
   @ManyToOne
   private User user;
 

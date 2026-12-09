@@ -2,7 +2,6 @@ spring:
   datasource:
     generate-unique-name: false
     name: tacocloud
-
 server:
   port: 8080
 
