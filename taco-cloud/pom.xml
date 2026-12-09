@@ -31,6 +31,11 @@
 
   <dependencies>
     <dependency>
+      <groupId>tacos</groupId>
+      <artifactId>tacocloud-domain</artifactId>
+      <version>0.0.3-SNAPSHOT</version>
+    </dependency>
+    <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-thymeleaf</artifactId>
     </dependency>

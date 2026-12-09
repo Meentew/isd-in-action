@@ -5,6 +5,6 @@
 From the repository root, run the application module only:
 
 ```powershell
-.\mvnw.cmd -pl taco-cloud spring-boot:run
+.\mvnw.cmd -pl taco-cloud -am spring-boot:run
 ```
 
