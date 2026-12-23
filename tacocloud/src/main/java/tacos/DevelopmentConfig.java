@@ -79,6 +79,11 @@ public class DevelopmentConfig {
               flourTortilla, cornTortilla, tomatoes,
               lettuce, salsa));
       tacoRepo.save(taco3);
+
+      Taco taco4 = new Taco();
+      taco4.setName("Hello Taco");
+      taco4.setIngredients(Arrays.asList(cornTortilla, tomatoes));
+      tacoRepo.save(taco4);
     };
   }
   

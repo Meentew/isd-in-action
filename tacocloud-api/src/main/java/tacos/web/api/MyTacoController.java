@@ -24,6 +24,7 @@ public class MyTacoController {
 
   @PostMapping(consumes="application/json")
   @ResponseStatus(HttpStatus.CREATED)
+  // Saves a taco submitted by the client.
   public Taco postTaco(@RequestBody Taco taco) {
     return tacoRepo.save(taco);
   }
